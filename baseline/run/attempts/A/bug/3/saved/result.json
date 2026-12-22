@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "request_hash": "0c1b8534e7c1f6a25e91a75517ef8a0e430bc4635f7b79e3afed116d86a89c2b",
+  "provenance": {
+    "model": {
+      "requested": "gpt-6.3-astra",
+      "resolved": "gpt-6.3-astra",
+      "config": {}
+    },
+    "harness": {
+      "name": "Linear Workbench Codex",
+      "revision": null,
+      "config": {
+        "delivery": "inline",
+        "tools": "disabled by instruction"
+      }
+    }
+  },
+  "status": "complete",
+  "reason": null,
+  "wall_seconds": null,
+  "cost": null,
+  "interventions": [],
+  "usage": null,
+  "trace": null,
+  "judge": null
+}

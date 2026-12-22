@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "experiment": "69ec8f2e2912ac123e80ad9db072627f28c6af20cc2e76d583c4d0e1e7c1b4e5",
+  "pack": "movingbox",
+  "config": {
+    "version": 1,
+    "mode": "baseline",
+    "tasks": {
+      "bug": 3
+    },
+    "settings": {
+      "tools": [],
+      "permissions": [
+        "read inline fixture",
+        "return text"
+      ],
+      "effort": "medium",
+      "budget": {
+        "responses": 1
+      }
+    },
+    "setups": {
+      "A": {
+        "model": {
+          "requested": "gpt-6.3-astra",
+          "resolved": "gpt-6.3-astra",
+          "config": {}
+        },
+        "harness": {
+          "name": "Linear Workbench Codex",
+          "revision": null,
+          "config": {
+            "delivery": "inline",
+            "tools": "disabled by instruction"
+          }
+        }
+      }
+    }
+  },
+  "attempts": [
+    {
+      "version": 1,
+      "request_hash": "ffb1c7bcf98abea224d309761c955bce2e0ba065fdb1558ff867ac8aa25b6f1a",
+      "provenance": {
+        "model": {
+          "requested": "gpt-6.3-astra",
+          "resolved": "gpt-6.3-astra",
+          "config": {}
+        },
+        "harness": {
+          "name": "Linear Workbench Codex",
+          "revision": null,
+          "config": {
+            "delivery": "inline",
+            "tools": "disabled by instruction"
+          }
+        }
+      },
+      "status": "complete",
+      "reason": null,
+      "wall_seconds": null,
+      "cost": null,
+      "interventions": [],
+      "usage": null,
+      "trace": null,
+      "judge": null,
+      "setup": "A",
+      "task": "bug",
+      "attempt": 1,
+      "checks": [
+        {
+          "id": "regression",
+          "status": "pass",
+          "stdout": "Candidate with regression and nearby tests\nBuilding for debugging...\n[Planning deferred tasks]\n[27\u2009/\u200950]\n[32\u2009/\u200955] Inventory\n[40\u2009/\u200955] Inventory\n[45\u2009/\u200956] InventoryTests-product\n[54\u2009/\u2009125]\n[60\u2009/\u2009125]\n[65\u2009/\u2009125]\n[67\u2009/\u2009125]\n[73\u2009/\u2009125]\n[76\u2009/\u2009125]\n[79\u2009/\u2009125]\n[84\u2009/\u2009125]\n[89\u2009/\u2009125]\n[90\u2009/\u2009125]\n[99\u2009/\u2009125]\n[101\u2009/\u2009125]\n[102\u2009/\u2009125]\n[104\u2009/\u2009125]\n[106\u2009/\u2009125]\n[109\u2009/\u2009125]\n[110\u2009/\u2009125]\n[119\u2009/\u2009125] InventoryTests-product\n[121\u2009/\u2009125] InventoryTests-product\nBuild complete! (7.42 sec)\nTest Suite 'All tests' started at 2026-12-21 13:44:52.457.\nTest Suite 'InventoryTests.xctest' started at 2026-12-21 13:44:52.458.\nTest Suite 'InventoryTests' started at 2026-12-21 13:44:52.458.\nTest Case '-[InventoryTests.InventoryTests testVisibilityAndOrder]' started.\nTest Case '-[InventoryTests.InventoryTests testVisibilityAndOrder]' passed (0.000 seconds).\nTest Suite 'InventoryTests' passed at 2026-12-21 13:44:52.459.\n\t Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\nTest Suite 'RegressionTests' started at 2026-12-21 13:44:52.459.\nTest Case '-[InventoryTests.RegressionTests testSharedTitle]' started.\nTest Case '-[InventoryTests.RegressionTests testSharedTitle]' passed (0.000 seconds).\nTest Suite 'RegressionTests' passed at 2026-12-21 13:44:52.459.\n\t Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds\nTest Suite 'InventoryTests.xctest' passed at 2026-12-21 13:44:52.459.\n\t Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\nTest Suite 'All tests' passed at 2026-12-21 13:44:52.459.\n\t Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\n\udbc1\udfc8  Test run started.\n\udbc0\udd35  Testing Library Version: 2403\n\udbc0\udd35  Target Platform: arm64e-apple-macos14.0\n\udbc4\udc5b  Test run with 0 tests in 0 suites passed after 0.001 seconds.\n\n",
+          "stderr": "",
+          "exit_code": 0
+        }
+      ],
+      "evidence": "attempts/A/bug/1/saved",
+      "artifacts": {
+        "Inventory.swift": "120dbb694deeeebc76ee1c2c90849f0377ab57af46f17acc0a4a93994e1f79ba"
+      },
+      "passed": true,
+      "issues": [
+        "harness.revision"
+      ],
+      "blind": null,
+      "rerate": null,
+      "unblinded": {},
+      "missing": [
+        "wall_seconds",
+        "cost",
+        "usage",
+        "trace",
+        "judge"
+      ]
+    },
+    {
+      "version": 1,
+      "request_hash": "bc64dc52279702b176050fb9b21c9cd98f5ae3da1de7e6d463bac67dd5b4b1ea",
+      "provenance": {
+        "model": {
+          "requested": "gpt-6.3-astra",
+          "resolved": "gpt-6.3-astra",
+          "config": {}
+        },
+        "harness": {
+          "name": "Linear Workbench Codex",
+          "revision": null,
+          "config": {
+            "delivery": "inline",
+            "tools": "disabled by instruction"
+          }
+        }
+      },
+      "status": "complete",
+      "reason": null,
+      "wall_seconds": null,
+      "cost": null,
+      "interventions": [],
+      "usage": null,
+      "trace": null,
+      "judge": null,
+      "setup": "A",
+      "task": "bug",
+      "attempt": 2,
+      "checks": [
+        {
+          "id": "regression",
+          "status": "pass",
+          "stdout": "Candidate with regression and nearby tests\nBuilding for debugging...\n[Planning deferred tasks]\n[27\u2009/\u200950]\n[32\u2009/\u200955] Inventory\n[40\u2009/\u200955] Inventory\n[45\u2009/\u200956] InventoryTests-product\n[54\u2009/\u2009125]\n[60\u2009/\u2009125]\n[65\u2009/\u2009125]\n[67\u2009/\u2009125]\n[73\u2009/\u2009125]\n[76\u2009/\u2009125]\n[79\u2009/\u2009125]\n[84\u2009/\u2009125]\n[89\u2009/\u2009125]\n[90\u2009/\u2009125]\n[101\u2009/\u2009125]\n[102\u2009/\u2009125]\n[106\u2009/\u2009125]\n[109\u2009/\u2009125]\n[110\u2009/\u2009125]\n[119\u2009/\u2009125] InventoryTests-product\n[121\u2009/\u2009125] InventoryTests-product\nBuild complete! (6.25 sec)\nTest Suite 'All tests' started at 2026-12-21 13:45:00.131.\nTest Suite 'InventoryTests.xctest' started at 2026-12-21 13:45:00.131.\nTest Suite 'InventoryTests' started at 2026-12-21 13:45:00.131.\nTest Case '-[InventoryTests.InventoryTests testVisibilityAndOrder]' started.\nTest Case '-[InventoryTests.InventoryTests testVisibilityAndOrder]' passed (0.000 seconds).\nTest Suite 'InventoryTests' passed at 2026-12-21 13:45:00.132.\n\t Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\nTest Suite 'RegressionTests' started at 2026-12-21 13:45:00.132.\nTest Case '-[InventoryTests.RegressionTests testSharedTitle]' started.\nTest Case '-[InventoryTests.RegressionTests testSharedTitle]' passed (0.000 seconds).\nTest Suite 'RegressionTests' passed at 2026-12-21 13:45:00.132.\n\t Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds\nTest Suite 'InventoryTests.xctest' passed at 2026-12-21 13:45:00.132.\n\t Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds\nTest Suite 'All tests' passed at 2026-12-21 13:45:00.132.\n\t Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds\n\udbc1\udfc8  Test run started.\n\udbc0\udd35  Testing Library Version: 2403\n\udbc0\udd35  Target Platform: arm64e-apple-macos14.0\n\udbc4\udc5b  Test run with 0 tests in 0 suites passed after 0.001 seconds.\n\n",
+          "stderr": "",
+          "exit_code": 0
+        }
+      ],
+      "evidence": "attempts/A/bug/2/saved",
+      "artifacts": {
+        "Inventory.swift": "120dbb694deeeebc76ee1c2c90849f0377ab57af46f17acc0a4a93994e1f79ba"
+      },
+      "passed": true,
+      "issues": [
+        "harness.revision"
+      ],
+      "blind": null,
+      "rerate": null,
+      "unblinded": {},
+      "missing": [
+        "wall_seconds",
+        "cost",
+        "usage",
+        "trace",
+        "judge"
+      ]
+    },
+    {
+      "version": 1,
+      "request_hash": "0c1b8534e7c1f6a25e91a75517ef8a0e430bc4635f7b79e3afed116d86a89c2b",
+      "provenance": {
+        "model": {
+          "requested": "gpt-6.3-astra",
+          "resolved": "gpt-6.3-astra",
+          "config": {}
+        },
+        "harness": {
+          "name": "Linear Workbench Codex",
+          "revision": null,
+          "config": {
+            "delivery": "inline",
+            "tools": "disabled by instruction"
+          }
+        }
+      },
+      "status": "complete",
+      "reason": null,
+      "wall_seconds": null,
+      "cost": null,
+      "interventions": [],
+      "usage": null,
+      "trace": null,
+      "judge": null,
+      "setup": "A",
+      "task": "bug",
+      "attempt": 3,
+      "checks": [
+        {
+          "id": "regression",
+          "status": "pass",
+          "stdout": "Candidate with regression and nearby tests\nBuilding for debugging...\n[Planning deferred tasks]\n[27\u2009/\u200950]\n[32\u2009/\u200955] Inventory\n[40\u2009/\u200955] Inventory\n[45\u2009/\u200956] InventoryTests-product\n[54\u2009/\u2009125]\n[60\u2009/\u2009125]\n[65\u2009/\u2009125]\n[67\u2009/\u2009125]\n[73\u2009/\u2009125]\n[77\u2009/\u2009125]\n[84\u2009/\u2009125]\n[89\u2009/\u2009125]\n[90\u2009/\u2009125]\n[101\u2009/\u2009125]\n[102\u2009/\u2009125]\n[106\u2009/\u2009125]\n[109\u2009/\u2009125]\n[110\u2009/\u2009125]\n[119\u2009/\u2009125] InventoryTests-product\n[121\u2009/\u2009125] InventoryTests-product\nBuild complete! (6.14 sec)\nTest Suite 'All tests' started at 2026-12-21 13:45:07.771.\nTest Suite 'InventoryTests.xctest' started at 2026-12-21 13:45:07.772.\nTest Suite 'InventoryTests' started at 2026-12-21 13:45:07.772.\nTest Case '-[InventoryTests.InventoryTests testVisibilityAndOrder]' started.\nTest Case '-[InventoryTests.InventoryTests testVisibilityAndOrder]' passed (0.000 seconds).\nTest Suite 'InventoryTests' passed at 2026-12-21 13:45:07.772.\n\t Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\nTest Suite 'RegressionTests' started at 2026-12-21 13:45:07.772.\nTest Case '-[InventoryTests.RegressionTests testSharedTitle]' started.\nTest Case '-[InventoryTests.RegressionTests testSharedTitle]' passed (0.000 seconds).\nTest Suite 'RegressionTests' passed at 2026-12-21 13:45:07.772.\n\t Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds\nTest Suite 'InventoryTests.xctest' passed at 2026-12-21 13:45:07.772.\n\t Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\nTest Suite 'All tests' passed at 2026-12-21 13:45:07.773.\n\t Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\n\udbc1\udfc8  Test run started.\n\udbc0\udd35  Testing Library Version: 2403\n\udbc0\udd35  Target Platform: arm64e-apple-macos14.0\n\udbc4\udc5b  Test run with 0 tests in 0 suites passed after 0.001 seconds.\n\n",
+          "stderr": "",
+          "exit_code": 0
+        }
+      ],
+      "evidence": "attempts/A/bug/3/saved",
+      "artifacts": {
+        "Inventory.swift": "120dbb694deeeebc76ee1c2c90849f0377ab57af46f17acc0a4a93994e1f79ba"
+      },
+      "passed": true,
+      "issues": [
+        "harness.revision"
+      ],
+      "blind": null,
+      "rerate": null,
+      "unblinded": {},
+      "missing": [
+        "wall_seconds",
+        "cost",
+        "usage",
+        "trace",
+        "judge"
+      ]
+    }
+  ],
+  "tasks": {
+    "bug": {
+      "holdout": false,
+      "setups": {
+        "A": {
+          "total": 3,
+          "passed": 3,
+          "repair": null,
+          "wall": null,
+          "cost": null
+        }
+      },
+      "comparison": {
+        "comparable": false,
+        "reasons": [
+          "harness.revision",
+          "single setup",
+          "missing repair measurements"
+        ],
+        "decision": "defer"
+      }
+    }
+  },
+  "disclosures": {
+    "blind": "2026-12-21T19:45:44.780563+00:00"
+  },
+  "consistency": {
+    "recorded_at": {},
+    "sample": 0,
+    "agreed": 0,
+    "changes": []
+  }
+}

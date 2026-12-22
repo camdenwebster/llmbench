@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "bug",
+  "prompt": "Opening the Office inventory shows just one Lamp even though I saved two separate Lamps there. Fix visibleItems in the supplied Swift package. Keep the API and first-seen ordering, exclude archived and out-of-room records, and keep repeated imports of the same record from producing extra rows. Return only the complete replacement Inventory.swift file as plain Swift source.",
+  "fixtures": "input",
+  "artifacts": ["Inventory.swift"],
+  "capabilities": ["swift"],
+  "checks": [{"id": "regression", "command": ["python3", "check.py"]}],
+  "rubric": [
+    "Does the fix preserve distinct items and suppress repeated imports across filter combinations?",
+    "Is the change focused, readable and efficient enough to ship?"
+  ],
+  "holdout": false
+}

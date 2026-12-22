@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "nonce": "7ba73dcffea94d61ae061adf578f3884",
+  "config": {
+    "version": 1,
+    "mode": "baseline",
+    "tasks": {
+      "bug": 3
+    },
+    "settings": {
+      "tools": [],
+      "permissions": [
+        "read inline fixture",
+        "return text"
+      ],
+      "effort": "medium",
+      "budget": {
+        "responses": 1
+      }
+    },
+    "setups": {
+      "A": {
+        "model": {
+          "requested": "gpt-6.3-astra",
+          "resolved": "gpt-6.3-astra",
+          "config": {}
+        },
+        "harness": {
+          "name": "Linear Workbench Codex",
+          "revision": null,
+          "config": {
+            "delivery": "inline",
+            "tools": "disabled by instruction"
+          }
+        }
+      }
+    }
+  },
+  "files": {
+    "pack.json": "79ac0ddc86e6a3ee53d2f54529d4118859119da47a9e7c431f241ab8d3e7c309",
+    "bug": {
+      "check.py": "11a266873ba222dac557ec0aae324418d2c01930ab1a16df7d02a74526e19a0c",
+      "input": {
+        "Tests": {
+          "InventoryTests": {
+            "InventoryTests.swift": "77b78145f2a7a63469fb958dad93bbda1b7b55047c05ddabc3ee799c09a251f4"
+          }
+        },
+        "Package.swift": "57af93b5567ba245e452cd62f3f15e3bcd653faca77a4a836dfa16bc7b724a4a",
+        "Sources": {
+          "Inventory": {
+            "Inventory.swift": "d4363a5174f22ab4c8e4a76b73dadc7681ece9a19d6302136f3b0d965847bc5e"
+          }
+        }
+      },
+      "task.json": "91ddc5aec43cb85fee3a0992b93d012b8f556b33f31ea52f40dd6014cecda6f6",
+      "RegressionTests.swift": "0981879973560507e76b8e3a053b180268d4f80ecb83ca255afaa3da8c540aa2"
+    },
+    "verification": {
+      "Reference.swift": "31339e6b932f032a0c2076b86c775e9d4354855269dabe94934f27dbdf152c76",
+      "check.py": "fe738a8fe03ac0cc7b41197ca54ddd2aeea1b8046808b44b219d1ba579041c74",
+      "input": {
+        "Tests": {
+          "InventoryTests": {
+            "InventoryTests.swift": "32dbb3b3264cd3a5bad55992adfdb5b4d0b7481d0a5553c230e28349bb40893b"
+          }
+        },
+        "Package.swift": "57af93b5567ba245e452cd62f3f15e3bcd653faca77a4a836dfa16bc7b724a4a",
+        "Sources": {
+          "Inventory": {
+            "Inventory.swift": "b7e1d8a71d54c6d7373fae0c4f17ba7bece2790ded86b71035c12b36771dde35"
+          }
+        }
+      },
+      "task.json": "4364baced7098eabe29052d28ccac64f099f8470d1e058b30aa8632fd287d49b"
+    },
+    "copy": {
+      "check.py": "bb11e4dbf8c5fba7e766b7f47e7c61e2a6d617bd7d28fd818327efc3fc240a5e",
+      "input": {
+        "brief.txt": "742c5c86c2547fc996b06ab9871e4f063be8a80b9a2325cad00055a365460254"
+      },
+      "task.json": "3824c0ce84d98fb17515d95f9160949a3305b987c8b8fe06b849febf3415ff61"
+    }
+  },
+  "cards": {
+    "bug": {
+      "version": 1,
+      "id": "bug",
+      "prompt": "Opening the Office inventory shows just one Lamp even though I saved two separate Lamps there. Fix visibleItems in the supplied Swift package. Keep the API and first-seen ordering, exclude archived and out-of-room records, and keep repeated imports of the same record from producing extra rows. Return only the complete replacement Inventory.swift file as plain Swift source.",
+      "fixtures": "input",
+      "artifacts": [
+        "Inventory.swift"
+      ],
+      "capabilities": [
+        "swift"
+      ],
+      "checks": [
+        {
+          "id": "regression",
+          "command": [
+            "python3",
+            "check.py"
+          ]
+        }
+      ],
+      "rubric": [
+        "Does the fix preserve distinct items and suppress repeated imports across filter combinations?",
+        "Is the change focused, readable and efficient enough to ship?"
+      ],
+      "holdout": false
+    }
+  },
+  "setup_order": [
+    "A"
+  ],
+  "missing": [
+    "A.harness.revision"
+  ],
+  "pack_id": "movingbox"
+}

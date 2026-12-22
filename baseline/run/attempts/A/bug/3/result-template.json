@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "request_hash": "0c1b8534e7c1f6a25e91a75517ef8a0e430bc4635f7b79e3afed116d86a89c2b",
+  "provenance": {
+    "model": {
+      "requested": null,
+      "resolved": null,
+      "config": {}
+    },
+    "harness": {
+      "name": null,
+      "revision": null,
+      "config": {}
+    }
+  },
+  "status": null,
+  "reason": null,
+  "wall_seconds": null,
+  "cost": null,
+  "interventions": null,
+  "usage": null,
+  "trace": null,
+  "judge": null
+}

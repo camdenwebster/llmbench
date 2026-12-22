@@ -1,0 +1,11 @@
+{
+  "checks": [
+    {
+      "id": "regression",
+      "status": "pass",
+      "stdout": "Candidate with regression and nearby tests\nBuilding for debugging...\n[Planning deferred tasks]\n[27\u2009/\u200950]\n[32\u2009/\u200955] Inventory\n[40\u2009/\u200955] Inventory\n[45\u2009/\u200956] InventoryTests-product\n[54\u2009/\u2009125]\n[60\u2009/\u2009125]\n[65\u2009/\u2009125]\n[67\u2009/\u2009125]\n[73\u2009/\u2009125]\n[76\u2009/\u2009125]\n[79\u2009/\u2009125]\n[84\u2009/\u2009125]\n[89\u2009/\u2009125]\n[90\u2009/\u2009125]\n[99\u2009/\u2009125]\n[101\u2009/\u2009125]\n[102\u2009/\u2009125]\n[104\u2009/\u2009125]\n[106\u2009/\u2009125]\n[109\u2009/\u2009125]\n[110\u2009/\u2009125]\n[119\u2009/\u2009125] InventoryTests-product\n[121\u2009/\u2009125] InventoryTests-product\nBuild complete! (7.42 sec)\nTest Suite 'All tests' started at 2026-12-21 13:44:52.457.\nTest Suite 'InventoryTests.xctest' started at 2026-12-21 13:44:52.458.\nTest Suite 'InventoryTests' started at 2026-12-21 13:44:52.458.\nTest Case '-[InventoryTests.InventoryTests testVisibilityAndOrder]' started.\nTest Case '-[InventoryTests.InventoryTests testVisibilityAndOrder]' passed (0.000 seconds).\nTest Suite 'InventoryTests' passed at 2026-12-21 13:44:52.459.\n\t Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\nTest Suite 'RegressionTests' started at 2026-12-21 13:44:52.459.\nTest Case '-[InventoryTests.RegressionTests testSharedTitle]' started.\nTest Case '-[InventoryTests.RegressionTests testSharedTitle]' passed (0.000 seconds).\nTest Suite 'RegressionTests' passed at 2026-12-21 13:44:52.459.\n\t Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds\nTest Suite 'InventoryTests.xctest' passed at 2026-12-21 13:44:52.459.\n\t Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\nTest Suite 'All tests' passed at 2026-12-21 13:44:52.459.\n\t Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds\n\udbc1\udfc8  Test run started.\n\udbc0\udd35  Testing Library Version: 2403\n\udbc0\udd35  Target Platform: arm64e-apple-macos14.0\n\udbc4\udc5b  Test run with 0 tests in 0 suites passed after 0.001 seconds.\n\n",
+      "stderr": "",
+      "exit_code": 0
+    }
+  ]
+}

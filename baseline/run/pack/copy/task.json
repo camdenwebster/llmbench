@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "copy",
+  "prompt": "Write a plain English MovingBox App Store What's New note from the synthetic fact sheet in the style of the examples. Cover both changes in two sentences, search first, using the terms serial number, crash and photo (plurals allowed). Keep it within 160 characters. Make no additional claims. Return only the note in release.txt.",
+  "fixtures": "input",
+  "artifacts": ["release.txt"],
+  "capabilities": [],
+  "checks": [{"id": "copy-keywords", "command": ["python3", "check.py"]}],
+  "rubric": [
+    "Human factual review required. Does the fact sheet support every claim and implication? The keyword screen cannot establish accuracy.",
+    "Does the voice match the samples?",
+    "Can someone scanning the note immediately understand both changes?",
+    "What edits are needed before shipping?"
+  ],
+  "holdout": false
+}

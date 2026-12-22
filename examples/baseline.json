@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "mode": "baseline",
+  "tasks": {
+    "bug": 3
+  },
+  "settings": {
+    "tools": [],
+    "permissions": [
+      "read fixtures",
+      "return text"
+    ],
+    "effort": "standard",
+    "budget": {
+      "seconds": 600
+    }
+  },
+  "setups": {
+    "A": {
+      "model": {
+        "requested": null,
+        "resolved": null,
+        "config": {}
+      },
+      "harness": {
+        "name": null,
+        "revision": null,
+        "config": {}
+      }
+    }
+  }
+}

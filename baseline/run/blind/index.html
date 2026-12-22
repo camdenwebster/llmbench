@@ -1,0 +1,97 @@
+<!doctype html><meta charset="utf-8"><title>Review</title>
+<style>section{display:flex;overflow:auto}article{min-width:42vw;padding:1em}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
+<h2>bug</h2>
+<pre>Opening the Office inventory shows just one Lamp even though I saved two separate Lamps there. Fix visibleItems in the supplied Swift package. Keep the API and first-seen ordering, exclude archived and out-of-room records, and keep repeated imports of the same record from producing extra rows. Return only the complete replacement Inventory.swift file as plain Swift source.</pre>
+<p>Does the fix preserve distinct items and suppress repeated imports across filter combinations?</p>
+<p>Is the change focused, readable and efficient enough to ship?</p>
+<details><summary>Package.swift</summary><pre>// swift-tools-version: 5.9
+import PackageDescription
+
+let package = Package(
+    name: &quot;Inventory&quot;,
+    targets: [
+        .target(name: &quot;Inventory&quot;),
+        .testTarget(name: &quot;InventoryTests&quot;, dependencies: [&quot;Inventory&quot;])
+    ]
+)
+</pre></details>
+<details><summary>Sources/Inventory/Inventory.swift</summary><pre>struct Item: Equatable {
+    let id: String
+    let title: String
+    let room: String
+    let archived: Bool
+}
+
+func visibleItems(_ items: [Item], in room: String?) -&gt; [Item] {
+    var seen = Set&lt;String&gt;()
+    return items.filter { item in
+        !item.archived &amp;&amp; (room == nil || item.room == room) &amp;&amp; seen.insert(item.title).inserted
+    }
+}
+</pre></details>
+<details><summary>Tests/InventoryTests/InventoryTests.swift</summary><pre>import XCTest
+@testable import Inventory
+
+final class InventoryTests: XCTestCase {
+    func testVisibilityAndOrder() {
+        let desk = Item(id: &quot;3&quot;, title: &quot;Desk&quot;, room: &quot;Office&quot;, archived: false)
+        let bowl = Item(id: &quot;2&quot;, title: &quot;Bowl&quot;, room: &quot;Kitchen&quot;, archived: false)
+        let pen = Item(id: &quot;1&quot;, title: &quot;Pen&quot;, room: &quot;Office&quot;, archived: true)
+        let records = [desk, bowl, pen, desk]
+        XCTAssertEqual(visibleItems(records, in: nil), [desk, bowl])
+        XCTAssertEqual(visibleItems(records, in: &quot;Office&quot;), [desk])
+        XCTAssertEqual(visibleItems(records, in: &quot;Hall&quot;), [])
+        XCTAssertEqual(visibleItems([], in: nil), [])
+    }
+}
+</pre></details>
+<section>
+<article><h3>3e824d5d15</h3>
+<h4>Inventory.swift</h4><pre>struct Item: Equatable {
+    let id: String
+    let title: String
+    let room: String
+    let archived: Bool
+}
+
+func visibleItems(_ items: [Item], in room: String?) -&gt; [Item] {
+    var seen = Set&lt;String&gt;()
+    return items.filter { item in
+        !item.archived &amp;&amp; (room == nil || item.room == room) &amp;&amp; seen.insert(item.id).inserted
+    }
+}
+</pre>
+</article>
+<article><h3>2de735827e</h3>
+<h4>Inventory.swift</h4><pre>struct Item: Equatable {
+    let id: String
+    let title: String
+    let room: String
+    let archived: Bool
+}
+
+func visibleItems(_ items: [Item], in room: String?) -&gt; [Item] {
+    var seen = Set&lt;String&gt;()
+    return items.filter { item in
+        !item.archived &amp;&amp; (room == nil || item.room == room) &amp;&amp; seen.insert(item.id).inserted
+    }
+}
+</pre>
+</article>
+<article><h3>7d16a0af8b</h3>
+<h4>Inventory.swift</h4><pre>struct Item: Equatable {
+    let id: String
+    let title: String
+    let room: String
+    let archived: Bool
+}
+
+func visibleItems(_ items: [Item], in room: String?) -&gt; [Item] {
+    var seen = Set&lt;String&gt;()
+    return items.filter { item in
+        !item.archived &amp;&amp; (room == nil || item.room == room) &amp;&amp; seen.insert(item.id).inserted
+    }
+}
+</pre>
+</article>
+</section>

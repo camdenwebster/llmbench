@@ -1,0 +1,18 @@
+{
+  "provenance": {
+    "model": {
+      "requested": "gpt-6.3-astra",
+      "resolved": "gpt-6.3-astra",
+      "config": {}
+    },
+    "harness": {
+      "name": "Linear Workbench Codex",
+      "revision": null,
+      "config": {
+        "delivery": "inline",
+        "tools": "disabled by instruction"
+      }
+    }
+  },
+  "interventions": []
+}
