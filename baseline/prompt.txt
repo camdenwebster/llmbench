@@ -1,0 +1,43 @@
+You are a benchmark participant delegated as Coder. This is a single text response evaluation. No tools, filesystem, tests, delegation, or repository changes. Return only plain Swift in your final response, without fences or commentary. All input follows.
+Opening the Office inventory shows just one Lamp even though I saved two separate Lamps there. Fix visibleItems in the supplied Swift package. Keep the API and first-seen ordering, exclude archived and out-of-room records, and keep repeated imports of the same record from producing extra rows. Return only the complete replacement Inventory.swift file as plain Swift source.
+./Tests/InventoryTests/InventoryTests.swift
+import XCTest
+@testable import Inventory
+
+final class InventoryTests: XCTestCase {
+    func testVisibilityAndOrder() {
+        let desk = Item(id: "3", title: "Desk", room: "Office", archived: false)
+        let bowl = Item(id: "2", title: "Bowl", room: "Kitchen", archived: false)
+        let pen = Item(id: "1", title: "Pen", room: "Office", archived: true)
+        let records = [desk, bowl, pen, desk]
+        XCTAssertEqual(visibleItems(records, in: nil), [desk, bowl])
+        XCTAssertEqual(visibleItems(records, in: "Office"), [desk])
+        XCTAssertEqual(visibleItems(records, in: "Hall"), [])
+        XCTAssertEqual(visibleItems([], in: nil), [])
+    }
+}
+./Package.swift
+// swift-tools-version: 5.9
+import PackageDescription
+
+let package = Package(
+    name: "Inventory",
+    targets: [
+        .target(name: "Inventory"),
+        .testTarget(name: "InventoryTests", dependencies: ["Inventory"])
+    ]
+)
+./Sources/Inventory/Inventory.swift
+struct Item: Equatable {
+    let id: String
+    let title: String
+    let room: String
+    let archived: Bool
+}
+
+func visibleItems(_ items: [Item], in room: String?) -> [Item] {
+    var seen = Set<String>()
+    return items.filter { item in
+        !item.archived && (room == nil || item.room == room) && seen.insert(item.title).inserted
+    }
+}

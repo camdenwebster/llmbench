@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "mode": "combined",
+  "tasks": {
+    "bug": 3,
+    "copy": 1,
+    "verification": 1
+  },
+  "settings": {
+    "tools": [],
+    "permissions": [
+      "read fixtures",
+      "return text"
+    ],
+    "effort": "standard",
+    "budget": {
+      "seconds": 600
+    }
+  },
+  "setups": {
+    "A": {
+      "model": {
+        "requested": "example-a",
+        "resolved": "example-a-v1",
+        "config": {}
+      },
+      "harness": {
+        "name": "manual",
+        "revision": "1",
+        "config": {}
+      }
+    },
+    "B": {
+      "model": {
+        "requested": "example-b",
+        "resolved": "example-b-v1",
+        "config": {}
+      },
+      "harness": {
+        "name": "manual",
+        "revision": "2",
+        "config": {}
+      }
+    }
+  }
+}

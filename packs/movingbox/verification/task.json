@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "verification",
+  "prompt": "The supplied Swift package passes its current tests despite an incorrect inventory total. Add a focused XCTest regression that fails by assertion on the supplied code and passes for the documented behavior. Return only CandidateTests.swift as plain source containing an XCTestCase subclass named CandidateTests with ordinary test methods. Leave the implementation and existing test alone.",
+  "fixtures": "input",
+  "artifacts": ["CandidateTests.swift"],
+  "capabilities": ["swift"],
+  "checks": [{"id": "discrimination", "command": ["python3", "check.py"]}],
+  "rubric": [
+    "Does the assertion encode the public contract without inspecting implementation details?",
+    "Would the example and failure message help a maintainer diagnose the error?"
+  ],
+  "holdout": true
+}

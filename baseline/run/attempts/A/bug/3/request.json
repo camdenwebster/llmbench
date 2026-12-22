@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "experiment": "69ec8f2e2912ac123e80ad9db072627f28c6af20cc2e76d583c4d0e1e7c1b4e5",
+  "setup": "A",
+  "task": "bug",
+  "attempt": 3,
+  "provenance": {
+    "model": {
+      "requested": "gpt-6.3-astra",
+      "resolved": "gpt-6.3-astra",
+      "config": {}
+    },
+    "harness": {
+      "name": "Linear Workbench Codex",
+      "revision": null,
+      "config": {
+        "delivery": "inline",
+        "tools": "disabled by instruction"
+      }
+    }
+  },
+  "settings": {
+    "tools": [],
+    "permissions": [
+      "read inline fixture",
+      "return text"
+    ],
+    "effort": "medium",
+    "budget": {
+      "responses": 1
+    }
+  },
+  "mode": "baseline",
+  "prompt": "Opening the Office inventory shows just one Lamp even though I saved two separate Lamps there. Fix visibleItems in the supplied Swift package. Keep the API and first-seen ordering, exclude archived and out-of-room records, and keep repeated imports of the same record from producing extra rows. Return only the complete replacement Inventory.swift file as plain Swift source.",
+  "fixtures": "input",
+  "artifacts": [
+    "Inventory.swift"
+  ],
+  "capabilities": [
+    "swift"
+  ],
+  "fixture_hashes": {
+    "Tests": {
+      "InventoryTests": {
+        "InventoryTests.swift": "77b78145f2a7a63469fb958dad93bbda1b7b55047c05ddabc3ee799c09a251f4"
+      }
+    },
+    "Package.swift": "57af93b5567ba245e452cd62f3f15e3bcd653faca77a4a836dfa16bc7b724a4a",
+    "Sources": {
+      "Inventory": {
+        "Inventory.swift": "d4363a5174f22ab4c8e4a76b73dadc7681ece9a19d6302136f3b0d965847bc5e"
+      }
+    }
+  }
+}

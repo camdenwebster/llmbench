@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "round": "blind",
+  "ratings": [
+    {
+      "id": "3e824d5d15",
+      "ship": null,
+      "reason": null,
+      "repair_minutes": null,
+      "recognized": null,
+      "recognition_reason": null
+    },
+    {
+      "id": "2de735827e",
+      "ship": null,
+      "reason": null,
+      "repair_minutes": null,
+      "recognized": null,
+      "recognition_reason": null
+    },
+    {
+      "id": "7d16a0af8b",
+      "ship": null,
+      "reason": null,
+      "repair_minutes": null,
+      "recognized": null,
+      "recognition_reason": null
+    }
+  ]
+}

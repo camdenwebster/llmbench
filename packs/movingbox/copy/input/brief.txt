@@ -1,0 +1,8 @@
+Synthetic release facts (complete)
+- You can now search inventory items by serial number.
+- We fixed a crash that could happen when exporting photos.
+No other changes, performance measurements or pricing announcements are authorized.
+
+Voice samples from unrelated fictional releases (style only)
+- Find a box by its label. We fixed a missing room name on printed lists.
+- Moving a lamp? You can change its room right from the item list.
